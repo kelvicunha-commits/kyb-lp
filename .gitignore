@@ -1,0 +1,9 @@
+# Originais e arquivos internos: não vão para o site
+assets/imersao/src/
+assets/fotos/corretores/
+assets/video/
+*-artifact.html
+build-artifact.py
+sync-forms.py
+*.tmp
+assets/momentos/
