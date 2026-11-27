@@ -7,3 +7,5 @@ build-artifact.py
 sync-forms.py
 *.tmp
 assets/momentos/
+assets/fotos/
+assets/imersao/

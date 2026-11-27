@@ -5,9 +5,7 @@ O corretor responde por um formulário próprio, no visual da página, e as resp
 
 ## O que tem na página
 
-- Abertura com imersão nos empreendimentos (Tera e Marine Urban Design), que alterna entre as marcas sozinha
-- Carrossel de empreendimentos
-- Formulário passo a passo com:
+Só o formulário da pesquisa, passo a passo, com:
   - contador de seções e avanço automático
   - máscara de WhatsApp e validação de CRECI
   - opção "Usar a mesma resposta" para quem trabalha com as duas marcas
@@ -17,7 +15,7 @@ O corretor responde por um formulário próprio, no visual da página, e as resp
 ```
 index.html        a página inteira (HTML, CSS e JavaScript)
 forms-config.js   perguntas dos dois Google Forms (gerado pelo sync-forms.py)
-assets/           logos, fotos dos empreendimentos, imersão e momentos
+assets/           logos da Alliance e da Urban
 CHANGELOG.md      histórico de versões
 ```
 

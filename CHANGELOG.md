@@ -4,6 +4,15 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [3.0.0] — 2026-11-27
+
+A página passa a ter só o formulário da pesquisa.
+
+### Removido
+- Abertura com a imersão nos empreendimentos e a faixa de números.
+- Carrossel de empreendimentos.
+- Rodapé.
+
 ## [2.0.0] — 2026-11-27
 
 ### Adicionado
