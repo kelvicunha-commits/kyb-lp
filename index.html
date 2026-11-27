@@ -154,6 +154,10 @@ textarea.kf-input{min-height:120px;resize:vertical;line-height:1.5}
 .kf-grid-row button:hover{border-color:var(--ink)}
 .kf-grid-row button.sel{background:var(--accent);border-color:var(--accent);color:#fff}
 .kf-grid-row.miss .lbl{color:var(--accent-ink)}
+.kf-just{grid-column:1/-1;display:none;padding:0 0 2px}
+.kf-just.show{display:block;animation:kfin .3s var(--ease) both}
+.kf-just-in{width:100%;border:0;border-bottom:1px dashed var(--line);background:transparent;padding:8px 0;font:400 14px var(--f-sans);color:var(--ink);outline:none;border-radius:0}
+.kf-just-in:focus{border-bottom:1px solid var(--accent)}
 .kf-nav .btn{margin-left:auto}
 .kf-info{position:relative;flex:none;width:20px;height:20px;border-radius:50%;border:1px solid var(--mute);display:grid;place-items:center;font:600 11px var(--f-mono);color:var(--mute);cursor:help;margin-left:auto}
 .kf-info::after{content:attr(data-tip);position:absolute;right:-6px;bottom:calc(100% + 10px);width:250px;padding:10px 12px;background:var(--ink);color:#fff;font:400 12.5px/1.45 var(--f-sans);text-align:left;opacity:0;pointer-events:none;transform:translateY(4px);transition:opacity .2s,transform .2s;z-index:5}
@@ -272,6 +276,10 @@ window.KF=(()=>{
   const state={};let brand=null,S=null;
 
   const PRIV={alliance:'https://alliance.com.br/politica-de-privacidade/',urban:'https://vivaurban.com.br/lgpd'};
+  /* justificativa opcional das notas: pergunta de texto logo depois da grade (o corretor escreve embaixo de cada nota de 0 a 3) */
+  const isJust=q=>q.type==='paragraph'&&/^justificativa das notas/i.test(q.title);
+  const low=v=>v!=null&&v!==''&&Number(v)<=3;
+  function justFor(q){const Q=FORMS[brand].questions,n=Q[Q.indexOf(q)+1];return q.type==='grid'&&n&&isJust(n)?n:null}
   const isNA=v=>/^n[ãa]o se aplica$/i.test(String(v).trim());
   const naTip=q=>/dificuldade/i.test(q.title)?'Ao marcar, você confirma que não tem dificuldade para vender a '+NAMES[brand]+'.':'Ao marcar, você confirma que nenhuma das opções desta pergunta se aplica ao seu caso.';
   const citeN=q=>{const m=String(q.title).match(/^cite\s+(\d+)/i);return m?Math.min(+m[1],10):0};
@@ -280,7 +288,7 @@ window.KF=(()=>{
   function sections(){const out=[];FORMS[brand].questions.forEach(q=>{if(q.section&&!out.includes(q.section))out.push(q.section)});return out}
   function st(b){return state[b]||(state[b]={step:0,ans:{},done:false,seen:false})}
 
-  function steps(){return FORMS[brand].questions.map((q,i)=>({q,i}))}
+  function steps(){return FORMS[brand].questions.map((q,i)=>({q,i})).filter(x=>!isJust(x.q))}
   function load(b){
     brand=b;S=st(b);
     render();
@@ -357,10 +365,14 @@ window.KF=(()=>{
       const sel=$('select','kf-select');sel.innerHTML='<option value="">Selecione…</option>'+q.options.map(o=>'<option'+(a.v===o?' selected':'')+'>'+esc(o)+'</option>').join('');
       sel.onchange=()=>{a.v=sel.value;if(a.v)autoNext(q)};stp.append(sel);
     }else if(q.type==='grid'){
+      const jq=justFor(q);if(jq&&!a.just)a.just={};
       const g=$('div','kf-grid');g.style.setProperty('--n',q.cols.length);
       q.rows.forEach(r=>{
         const row=$('div','kf-grid-row');row.append($('span','lbl',esc(r.label)));
-        q.cols.forEach(c=>{const b=$('button',a.rows[r.entry]===c?'sel':'',esc(c));b.type='button';b.setAttribute('aria-label',r.label+': '+c);b.onclick=()=>{a.rows[r.entry]=c;row.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x===b));row.classList.remove('miss');if(q.rows.every(x=>a.rows[x.entry]!=null))autoNext(q)};row.append(b)});
+        let jw=null;
+        if(jq){jw=$('div','kf-just'+(low(a.rows[r.entry])?' show':''));const ji=$('input','kf-just-in');ji.placeholder='Por que essa nota? (opcional)';ji.setAttribute('aria-label','Justificativa da nota: '+r.label);ji.value=a.just[r.entry]||'';ji.oninput=()=>a.just[r.entry]=ji.value;jw.append(ji)}
+        q.cols.forEach(c=>{const b=$('button',a.rows[r.entry]===c?'sel':'',esc(c));b.type='button';b.setAttribute('aria-label',r.label+': '+c);b.onclick=()=>{a.rows[r.entry]=c;row.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x===b));row.classList.remove('miss');if(jw)jw.classList.toggle('show',low(c));if(q.rows.every(x=>a.rows[x.entry]!=null)&&!(jq&&q.rows.some(x=>low(a.rows[x.entry]))))autoNext(q)};row.append(b)});
+        if(jw)row.append(jw);
         g.append(row);
       });
       stp.append(g);
@@ -397,7 +409,9 @@ window.KF=(()=>{
     const F=FORMS[brand],p=new URLSearchParams();
     F.questions.forEach(q=>{
       const a=S.ans[key(q)];if(!a)return;
-      if(q.type==='grid'){q.rows.forEach(r=>{const v=a.rows[r.entry];if(v!=null)p.append('entry.'+r.entry,v)});return}
+      if(q.type==='grid'){q.rows.forEach(r=>{const v=a.rows[r.entry];if(v!=null)p.append('entry.'+r.entry,v)});
+        const jq=justFor(q);if(jq&&a.just){const t=q.rows.filter(r=>low(a.rows[r.entry])&&String(a.just[r.entry]||'').trim()).map(r=>r.label+' (nota '+a.rows[r.entry]+'): '+String(a.just[r.entry]).trim()).join('\n');if(t)p.append('entry.'+jq.entry,t)}
+        return}
       const k='entry.'+q.entry;
       if(q.type==='checkbox'){a.list.forEach(v=>p.append(k,v==='__other__'?'__other_option__':v));if(a.list.includes('__other__'))p.append(k+'.other_option_response',a.other.trim());return}
       if(!String(a.v).trim())return;

@@ -281,7 +281,7 @@ window.KYB_FORMS = {
    },
    {
     "type": "radio",
-    "title": "Você recomendaria vender Alliance a outro corretor?",
+    "title": "Você recomendaria a Alliance para outro corretor?",
     "help": "",
     "page": 3,
     "section": "Avaliação da Alliance",
@@ -675,7 +675,7 @@ window.KYB_FORMS = {
    },
    {
     "type": "radio",
-    "title": "Você recomendaria vender Urban a outro corretor?",
+    "title": "Você recomendaria a Urban para outro corretor?",
     "help": "",
     "page": 3,
     "section": "Avaliação da Urban",

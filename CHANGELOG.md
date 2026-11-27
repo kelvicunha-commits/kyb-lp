@@ -4,6 +4,14 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [3.3.0] — 2026-11-27
+
+### Adicionado
+- Justificativa opcional para as notas de 0 a 3 na avaliação: um campo aparece embaixo de cada item com nota baixa, e a página não avança sozinha enquanto houver nota baixa. Passa a valer quando a pergunta "Justificativa das notas (opcional)" existir no Google Forms.
+
+### Alterado
+- Pergunta de recomendação: "Você recomendaria a Alliance (ou a Urban) para outro corretor?".
+
 ## [3.2.0] — 2026-11-27
 
 ### Alterado
