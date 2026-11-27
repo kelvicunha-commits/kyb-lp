@@ -7,6 +7,19 @@ window.KYB_FORMS = {
   "pages": 7,
   "questions": [
    {
+    "type": "checkbox",
+    "title": "Autorizo o uso das minhas respostas e contatos pela Alliance e pela Urban para estudo e relacionamento comercial, conforme a LGPD.",
+    "help": "",
+    "page": 6,
+    "section": "Identificação",
+    "entry": 239946162,
+    "required": true,
+    "options": [
+     "Concordo"
+    ],
+    "other": false
+   },
+   {
     "type": "text",
     "title": "Nome completo",
     "help": "",
@@ -365,33 +378,6 @@ window.KYB_FORMS = {
     "other": true,
     "max": 3,
     "limitMsg": "Marque no máximo 3"
-   },
-   {
-    "type": "radio",
-    "title": "Quer ser convidado para as próximas ações com corretores da Alliance?",
-    "help": "",
-    "page": 6,
-    "section": "Fechamento",
-    "entry": 1304498886,
-    "required": false,
-    "options": [
-     "Sim",
-     "Não"
-    ],
-    "other": false
-   },
-   {
-    "type": "checkbox",
-    "title": "Autorizo o uso das minhas respostas e contatos pela Alliance e pela Urban para estudo e relacionamento comercial, conforme a LGPD.",
-    "help": "",
-    "page": 6,
-    "section": "Fechamento",
-    "entry": 239946162,
-    "required": true,
-    "options": [
-     "Concordo"
-    ],
-    "other": false
    }
   ],
   "skipped": []
@@ -402,6 +388,19 @@ window.KYB_FORMS = {
   "description": "Queremos ouvir quem está na linha de frente. Suas respostas são confidenciais e ajudam a Urban a construir um ecossistema mais focado nos canais e no desempenho. Leva cerca de 7 minutos.",
   "pages": 7,
   "questions": [
+   {
+    "type": "checkbox",
+    "title": "Autorizo o uso das minhas respostas e contatos pela Alliance e pela Urban para estudo e relacionamento comercial, conforme a LGPD.",
+    "help": "",
+    "page": 6,
+    "section": "Identificação",
+    "entry": 676645,
+    "required": true,
+    "options": [
+     "Concordo"
+    ],
+    "other": false
+   },
    {
     "type": "text",
     "title": "Nome completo",
@@ -759,33 +758,6 @@ window.KYB_FORMS = {
     "other": true,
     "max": 3,
     "limitMsg": "Marque no máximo 3"
-   },
-   {
-    "type": "radio",
-    "title": "Quer ser convidado para as próximas ações com corretores da Urban?",
-    "help": "",
-    "page": 6,
-    "section": "Fechamento",
-    "entry": 15489482,
-    "required": false,
-    "options": [
-     "Sim",
-     "Não"
-    ],
-    "other": false
-   },
-   {
-    "type": "checkbox",
-    "title": "Autorizo o uso das minhas respostas e contatos pela Alliance e pela Urban para estudo e relacionamento comercial, conforme a LGPD.",
-    "help": "",
-    "page": 6,
-    "section": "Fechamento",
-    "entry": 676645,
-    "required": true,
-    "options": [
-     "Concordo"
-    ],
-    "other": false
    }
   ],
   "skipped": []

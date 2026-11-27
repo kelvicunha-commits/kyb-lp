@@ -4,6 +4,14 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [3.4.0] — 2026-11-27
+
+### Alterado
+- A pergunta de autorização (LGPD), com os links das políticas de privacidade, passa a abrir o formulário.
+
+### Removido
+- Pergunta "Quer ser convidado para as próximas ações com corretores da Alliance (ou da Urban)?" e a seção "Fechamento". O formulário passa a ter 6 seções.
+
 ## [3.3.0] — 2026-11-27
 
 ### Adicionado
