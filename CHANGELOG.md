@@ -4,6 +4,12 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [3.1.0] — 2026-11-27
+
+### Removido
+- Opção "Usar a mesma resposta para a [outra marca]" em cada pergunta, junto com o preenchimento automático da pesquisa da outra marca.
+- Trecho "dá para reaproveitar respostas de uma na outra" no texto ao lado do formulário.
+
 ## [3.0.0] — 2026-11-27
 
 A página passa a ter só o formulário da pesquisa.

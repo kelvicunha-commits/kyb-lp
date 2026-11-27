@@ -8,7 +8,6 @@ O corretor responde por um formulário próprio, no visual da página, e as resp
 Só o formulário da pesquisa, passo a passo, com:
   - contador de seções e avanço automático
   - máscara de WhatsApp e validação de CRECI
-  - opção "Usar a mesma resposta" para quem trabalha com as duas marcas
 
 ## Estrutura
 
