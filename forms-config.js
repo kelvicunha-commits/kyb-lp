@@ -503,8 +503,7 @@ window.KYB_FORMS = {
      "Lançamento",
      "Em construção",
      "Pronto novo",
-     "Usado/revenda",
-     "Lotes"
+     "Usado/revenda"
     ],
     "other": false,
     "max": 2,
@@ -523,7 +522,6 @@ window.KYB_FORMS = {
      "Médio padrão",
      "Alto padrão",
      "Casas em condomínio",
-     "Lotes/loteamentos",
      "Segunda moradia/praia",
      "Comercial"
     ],

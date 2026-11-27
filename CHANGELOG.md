@@ -4,6 +4,11 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [3.1.1] — 2026-11-27
+
+### Removido
+- Opções "Lotes" e "Lotes/loteamentos" na pesquisa da Urban, que não trabalha com lotes.
+
 ## [3.1.0] — 2026-11-27
 
 ### Removido
