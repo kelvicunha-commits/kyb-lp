@@ -4,6 +4,19 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [3.2.0] — 2026-11-27
+
+### Alterado
+- Perguntas atualizadas com a versão atual dos Google Forms:
+  - "Qual o seu foco de venda?" sem limite de marcação;
+  - "Cite 5 pontos fortes" e "Cite 5 pontos de melhoria", em campos numerados;
+  - ferramentas que ajudariam a vender: até 4;
+  - maior dificuldade: até 3, ou "Não se aplica".
+- As opções de lotes continuam fora da pesquisa da Urban, mesmo depois de sincronizar com os Google Forms.
+
+### Removido
+- Pergunta "Se pudesse mudar uma coisa…", que já tinha saído dos Google Forms.
+
 ## [3.1.1] — 2026-11-27
 
 ### Removido

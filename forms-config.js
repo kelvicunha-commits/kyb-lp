@@ -88,7 +88,7 @@ window.KYB_FORMS = {
    {
     "type": "checkbox",
     "title": "Qual o seu foco de venda?",
-    "help": "Marque até 2",
+    "help": "Marque quantas quiser",
     "page": 1,
     "section": "Perfil e produto",
     "entry": 1046780694,
@@ -100,9 +100,7 @@ window.KYB_FORMS = {
      "Usado/revenda",
      "Lotes"
     ],
-    "other": false,
-    "max": 2,
-    "limitMsg": "Marque no máximo 2"
+    "other": false
    },
    {
     "type": "checkbox",
@@ -298,8 +296,8 @@ window.KYB_FORMS = {
    },
    {
     "type": "paragraph",
-    "title": "Quais são os pontos fortes da Alliance?",
-    "help": "Pode responder em poucas palavras",
+    "title": "Cite 5 pontos fortes da Alliance",
+    "help": "Um por linha",
     "page": 4,
     "section": "Percepção da Alliance",
     "entry": 1608095121,
@@ -307,8 +305,8 @@ window.KYB_FORMS = {
    },
    {
     "type": "paragraph",
-    "title": "Quais são os pontos de melhoria da Alliance?",
-    "help": "Pode responder em poucas palavras",
+    "title": "Cite 5 pontos de melhoria da Alliance",
+    "help": "Um por linha",
     "page": 4,
     "section": "Percepção da Alliance",
     "entry": 1683394207,
@@ -325,8 +323,8 @@ window.KYB_FORMS = {
    },
    {
     "type": "checkbox",
-    "title": "Quais 3 ferramentas mais ajudariam você a vender?",
-    "help": "Marque exatamente 3",
+    "title": "Quais ferramentas mais ajudariam você a vender?",
+    "help": "Marque até 4",
     "page": 5,
     "section": "Apoio",
     "entry": 135677316,
@@ -342,13 +340,13 @@ window.KYB_FORMS = {
      "Campanhas de premiação"
     ],
     "other": true,
-    "exact": 3,
-    "limitMsg": "Marque exatamente 3"
+    "max": 4,
+    "limitMsg": "Marque no máximo 4"
    },
    {
     "type": "checkbox",
     "title": "Qual a sua maior dificuldade para vender Alliance?",
-    "help": "Marque até 3",
+    "help": "Marque até 3, ou \"Não se aplica\"",
     "page": 5,
     "section": "Apoio",
     "entry": 187875549,
@@ -358,23 +356,15 @@ window.KYB_FORMS = {
      "Condições de pagamento",
      "Crédito/financiamento do cliente",
      "Falta de material",
-     "Demora no retorno",
+     "Demora no retorno pós-proposta",
      "Concorrência",
      "Comissão",
-     "Perfil do cliente"
+     "Perfil do cliente",
+     "Não se aplica"
     ],
     "other": true,
     "max": 3,
     "limitMsg": "Marque no máximo 3"
-   },
-   {
-    "type": "paragraph",
-    "title": "Se pudesse mudar uma coisa na Alliance para vender mais, o que seria?",
-    "help": "Opcional",
-    "page": 5,
-    "section": "Apoio",
-    "entry": 878824249,
-    "required": false
    },
    {
     "type": "radio",
@@ -408,7 +398,7 @@ window.KYB_FORMS = {
  },
  "urban": {
   "id": "1FAIpQLSfK8CzXwEu3NgFmDRN3NxCjpAz1hgmaxvjnW27APFZniKRyOQ",
-  "title": "KYB - URBAN",
+  "title": "Pesquisa - URBAN",
   "description": "Queremos ouvir quem está na linha de frente. Suas respostas são confidenciais e ajudam a Urban a construir um ecossistema mais focado nos canais e no desempenho. Leva cerca de 7 minutos.",
   "pages": 7,
   "questions": [
@@ -494,7 +484,7 @@ window.KYB_FORMS = {
    {
     "type": "checkbox",
     "title": "Qual o seu foco de venda?",
-    "help": "Marque até 2",
+    "help": "Marque quantas quiser",
     "page": 1,
     "section": "Perfil e produto",
     "entry": 1706297255,
@@ -505,9 +495,7 @@ window.KYB_FORMS = {
      "Pronto novo",
      "Usado/revenda"
     ],
-    "other": false,
-    "max": 2,
-    "limitMsg": "Marque no máximo 2"
+    "other": false
    },
    {
     "type": "checkbox",
@@ -702,8 +690,8 @@ window.KYB_FORMS = {
    },
    {
     "type": "paragraph",
-    "title": "Quais são os pontos fortes da Urban?",
-    "help": "Pode responder em poucas palavras",
+    "title": "Cite 5 pontos fortes da Urban",
+    "help": "Um por linha",
     "page": 4,
     "section": "Percepção da Urban",
     "entry": 1924640798,
@@ -711,8 +699,8 @@ window.KYB_FORMS = {
    },
    {
     "type": "paragraph",
-    "title": "Quais são os pontos de melhoria da Urban?",
-    "help": "Pode responder em poucas palavras",
+    "title": "Cite 5 pontos de melhoria da Urban",
+    "help": "Um por linha",
     "page": 4,
     "section": "Percepção da Urban",
     "entry": 471772345,
@@ -729,8 +717,8 @@ window.KYB_FORMS = {
    },
    {
     "type": "checkbox",
-    "title": "Quais 3 ferramentas mais ajudariam você a vender?",
-    "help": "Marque exatamente 3",
+    "title": "Quais ferramentas mais ajudariam você a vender?",
+    "help": "Marque até 4",
     "page": 5,
     "section": "Apoio",
     "entry": 731190388,
@@ -746,13 +734,13 @@ window.KYB_FORMS = {
      "Campanhas de premiação"
     ],
     "other": true,
-    "exact": 3,
-    "limitMsg": "Marque exatamente 3"
+    "max": 4,
+    "limitMsg": "Marque no máximo 4"
    },
    {
     "type": "checkbox",
     "title": "Qual a sua maior dificuldade para vender Urban?",
-    "help": "Marque até 3",
+    "help": "Marque até 3, ou \"Não se aplica\"",
     "page": 5,
     "section": "Apoio",
     "entry": 1499648954,
@@ -762,23 +750,15 @@ window.KYB_FORMS = {
      "Condições de pagamento",
      "Crédito/financiamento do cliente",
      "Falta de material",
-     "Demora no retorno",
+     "Demora no retorno pós-proposta",
      "Concorrência",
      "Comissão",
-     "Perfil do cliente"
+     "Perfil do cliente",
+     "Não se aplica"
     ],
     "other": true,
     "max": 3,
     "limitMsg": "Marque no máximo 3"
-   },
-   {
-    "type": "paragraph",
-    "title": "Se pudesse mudar uma coisa na Urban para vender mais, o que seria?",
-    "help": "Opcional",
-    "page": 5,
-    "section": "Apoio",
-    "entry": 1338858673,
-    "required": false
    },
    {
     "type": "radio",
