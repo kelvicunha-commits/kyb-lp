@@ -253,7 +253,7 @@ document.documentElement.dataset.brand=BRAND;
         <button type="button" role="tab" data-b="alliance" aria-label="Pesquisa Alliance"><img src="assets/logo-alliance.png" alt="Alliance"></button>
         <button type="button" role="tab" data-b="urban" aria-label="Pesquisa Urban"><img src="assets/logo-urban.png" alt="Urban"></button>
       </div>
-      <div class="panel-head"><b id="formTitle">Pesquisa Alliance</b><a id="formOpen" href="#" target="_blank" rel="noopener">Prefere o Google Forms? ↗</a></div>
+      <div class="panel-head"><b id="formTitle">Pesquisa Alliance</b></div>
       <!--EMBED-->
       <script src="forms-config.js"></script>
       <div class="kf" id="kf" aria-live="polite"></div>
@@ -452,7 +452,6 @@ window.KF=(()=>{
 const sw=document.getElementById('switch'),frame=document.getElementById('formFrame');
 function setBrand(b,user){
   BRAND=b;document.documentElement.dataset.brand=b;const B=BRANDS[b];
-  document.getElementById('formOpen').href=B.form;
   const go=document.getElementById('formGo');if(go)go.href=B.form;
   if(frame){const src=B.form+'?embedded=true';if(frame.src!==src)frame.src=src}
   if(window.KF&&KF.brand()!==b)KF.load(b);
