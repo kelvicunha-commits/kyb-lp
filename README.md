@@ -41,7 +41,3 @@ Seguimos o [versionamento semântico](https://semver.org/lang/pt-BR/):
 - **MAJOR** (2.0.0): mudança grande de estrutura ou de pesquisa
 - **MINOR** (1.1.0): seção, recurso ou pergunta nova
 - **PATCH** (1.0.1): correção de texto, foto ou detalhe visual
-
-## Antes do lançamento oficial
-
-A página tem `<meta name="robots" content="noindex, nofollow">`, para não aparecer no Google enquanto está em validação. Remova essa linha no lançamento.

@@ -4,6 +4,13 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [4.0.0] — 2026-12-02
+
+Lançamento oficial da pesquisa.
+
+### Removido
+- Bloqueio de indexação em buscadores (`noindex`).
+
 ## [3.4.2] — 2026-12-01
 
 ### Removido
