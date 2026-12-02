@@ -2,7 +2,7 @@
 window.KYB_FORMS = {
  "alliance": {
   "id": "1FAIpQLSfLtmt1QWk1L0o12rduvcJxYy7TVErjnkve3Xdz0-lT2fDABQ",
-  "title": "KYB - ALLIANCE",
+  "title": "Pesquisa ALLIANCE",
   "description": "Queremos ouvir quem está na linha de frente. Suas respostas são confidenciais e ajudam a Alliance a construir um ecossistema mais focado nos canais e no desempenho. Leva cerca de 7 minutos.",
   "pages": 6,
   "questions": [
