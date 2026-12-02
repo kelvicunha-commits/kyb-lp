@@ -4,6 +4,11 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [3.4.2] — 2026-12-01
+
+### Removido
+- Item "Depois" no texto ao lado do formulário.
+
 ## [3.4.1] — 2026-11-30
 
 ### Removido
