@@ -12,7 +12,9 @@ Só o formulário da pesquisa, passo a passo, com:
 ## Estrutura
 
 ```
-index.html        a página inteira (HTML, CSS e JavaScript)
+index.html        a página (HTML e CSS)
+inicio.js         marca inicial (Alliance ou Urban)
+app.js            formulário e envio para o Google Forms
 forms-config.js   perguntas dos dois Google Forms (gerado pelo sync-forms.py)
 assets/           logos da Alliance e da Urban
 CHANGELOG.md      histórico de versões

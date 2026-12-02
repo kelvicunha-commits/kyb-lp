@@ -4,6 +4,11 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [4.1.1] — 2026-12-02
+
+### Segurança
+- Código JavaScript em arquivos separados (`inicio.js` e `app.js`), sem script dentro do HTML. A página funciona com Content-Security-Policy `script-src 'self'`.
+
 ## [4.1.0] — 2026-12-02
 
 ### Adicionado
