@@ -4,6 +4,12 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e
 
 ## [Não lançado]
 
+## [4.1.0] — 2026-12-02
+
+### Adicionado
+- Justificativa opcional das notas de 0 a 3 passa a valer (pergunta criada nos Google Forms).
+- Alliance: opção "Dificuldade de negociação" na pergunta de maior dificuldade.
+
 ## [4.0.0] — 2026-12-02
 
 Lançamento oficial da pesquisa.

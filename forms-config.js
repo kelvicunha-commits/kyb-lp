@@ -4,13 +4,13 @@ window.KYB_FORMS = {
   "id": "1FAIpQLSfLtmt1QWk1L0o12rduvcJxYy7TVErjnkve3Xdz0-lT2fDABQ",
   "title": "KYB - ALLIANCE",
   "description": "Queremos ouvir quem está na linha de frente. Suas respostas são confidenciais e ajudam a Alliance a construir um ecossistema mais focado nos canais e no desempenho. Leva cerca de 7 minutos.",
-  "pages": 7,
+  "pages": 6,
   "questions": [
    {
     "type": "checkbox",
     "title": "Autorizo o uso das minhas respostas e contatos pela Alliance e pela Urban para estudo e relacionamento comercial, conforme a LGPD.",
     "help": "",
-    "page": 6,
+    "page": 0,
     "section": "Identificação",
     "entry": 239946162,
     "required": true,
@@ -293,6 +293,15 @@ window.KYB_FORMS = {
     "required": true
    },
    {
+    "type": "paragraph",
+    "title": "Justificativa das notas (opcional)",
+    "help": "Para as notas de 0 a 3, conte o motivo.",
+    "page": 3,
+    "section": "Avaliação da Alliance",
+    "entry": 1465281477,
+    "required": false
+   },
+   {
     "type": "radio",
     "title": "Você recomendaria a Alliance para outro corretor?",
     "help": "",
@@ -373,6 +382,7 @@ window.KYB_FORMS = {
      "Concorrência",
      "Comissão",
      "Perfil do cliente",
+     "Dificuldade de negociação",
      "Não se aplica"
     ],
     "other": true,
@@ -386,13 +396,13 @@ window.KYB_FORMS = {
   "id": "1FAIpQLSfK8CzXwEu3NgFmDRN3NxCjpAz1hgmaxvjnW27APFZniKRyOQ",
   "title": "Pesquisa - URBAN",
   "description": "Queremos ouvir quem está na linha de frente. Suas respostas são confidenciais e ajudam a Urban a construir um ecossistema mais focado nos canais e no desempenho. Leva cerca de 7 minutos.",
-  "pages": 7,
+  "pages": 6,
   "questions": [
    {
     "type": "checkbox",
     "title": "Autorizo o uso das minhas respostas e contatos pela Alliance e pela Urban para estudo e relacionamento comercial, conforme a LGPD.",
     "help": "",
-    "page": 6,
+    "page": 0,
     "section": "Identificação",
     "entry": 676645,
     "required": true,
@@ -671,6 +681,15 @@ window.KYB_FORMS = {
      "5"
     ],
     "required": true
+   },
+   {
+    "type": "paragraph",
+    "title": "Justificativa das notas (opcional)",
+    "help": "Para as notas de 0 a 3, conte o motivo.",
+    "page": 3,
+    "section": "Avaliação da Urban",
+    "entry": 827672195,
+    "required": false
    },
    {
     "type": "radio",
